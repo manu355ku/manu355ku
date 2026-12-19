@@ -8,6 +8,8 @@ Backend and full-stack engineer with **6+ years of experience** building scalabl
 
 ✉️ **[manohark7507@gmail.com](mailto:manohark7507@gmail.com)**
 
+📞 **[+91 99715 50999](tel:+919971550999)**
+
 💼 **[LinkedIn](https://linkedin.com/in/manoharkumar-3b6198179)**
 
 ## About Me
