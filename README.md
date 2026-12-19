@@ -19,6 +19,7 @@ Backend and full-stack engineer with **6+ years of experience** building scalabl
 - Implement JWT authentication, RBAC, WebSockets, and real-time features
 - Optimize MySQL, PostgreSQL, and MongoDB for better performance
 - Deliver end-to-end solutions with React.js and Next.js teams
+- Apply the **Agentic Development Life Cycle (ADLC)** to support AI-assisted software planning, development, and review
 
 ## Tech Stack
 
@@ -76,6 +77,12 @@ Backend and full-stack engineer with **6+ years of experience** building scalabl
 | **Dynamic PDF & Illustrator Integration** | Real-time document generation with Node.js and Adobe Illustrator API, dynamic PDFs, and live previews |
 | **Real Estate Management System** | Scalable role-based platform using Node.js, React.js, MySQL, JWT, and AWS |
 | **Medical Prescription System** | Healthcare platform with prescription management, patient tracking, dashboards, and optimized database performance |
+
+## Domain Experience
+
+- **Healthcare & Medical:** Prescription management and patient-tracking systems
+- **Travel & Booking Management:** Backend development for travel and booking workflows
+- **Athlete Booking:** Platforms and workflows for booking athletes
 
 ## Education
 
